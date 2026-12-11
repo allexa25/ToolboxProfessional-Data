@@ -1,0 +1,610 @@
+{
+  "schema_version": 1,
+  "catalog_version": 1,
+  "country": "RO",
+  "currency": "RON",
+  "vat_included": false,
+  "updated_at": null,
+  "rates": [
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj burlane",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj folie anticondens",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj jgheaburi",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj structură din lemn",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj tablă cutată",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj șipci și contrașipci",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj țiglă ceramică",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj țiglă metalică",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Demontare cofraje",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Montaj armături",
+      "unit": "kg",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Montaj cofraje",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Preparare beton pe șantier",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Preparare mortar",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Tencuială exterioară",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Tencuială interioară",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Turnare beton",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Turnare șapă",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Zidărie BCA",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Construcții",
+      "name": "Zidărie cărămidă",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Astupare șanțuri",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare găuri pentru doze",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere beton",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere zidărie",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare șanț beton",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare șanț zidărie",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj bandă LED",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj cablu electric",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj conductor împământare",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj corp de iluminat",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj cămin de vizitare",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj electrod împământare",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj platbandă împământare",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj priză",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj tablou electric",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj tub protecție",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj întrerupător",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Electrice",
+      "name": "Măsurare rezistență de dispersie",
+      "unit": "lucrare",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Aplicare amorsă",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Aplicare vopsea lavabilă",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Chituire rosturi",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Glet două straturi",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj faianță",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj gresie",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj parchet laminat",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj plinte",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj tapet",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Pereți despărțitori gips-carton",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Placare gips-carton",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Tavan suspendat gips-carton",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Finisaje",
+      "name": "Șlefuire glet",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Izolare conducte",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj baterie sanitară",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj conducte apă",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj conducte canalizare",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj obiect sanitar",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj radiator",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj încălzire în pardoseală",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Probă de presiune",
+      "unit": "lucrare",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Spălare instalație",
+      "unit": "lucrare",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Instalații",
+      "name": "Umplere și aerisire instalație",
+      "unit": "lucrare",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Aplicare grund",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Debitare profile",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Sudură",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Vopsire metal",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Scări",
+      "name": "Montaj balustradă",
+      "unit": "m",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Scări",
+      "name": "Placare podest",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Scări",
+      "name": "Placare trepte",
+      "unit": "buc.",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Compactare",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Finisare taluz",
+      "unit": "m²",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Săpătură manuală",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Săpătură mecanizată",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Transport pământ",
+      "unit": "cursă",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Transport pământ",
+      "unit": "km",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    },
+    {
+      "category": "Terasamente",
+      "name": "Umplutură pământ",
+      "unit": "m³",
+      "price": null,
+      "sources": [],
+      "updated_at": null
+    }
+  ]
+}
