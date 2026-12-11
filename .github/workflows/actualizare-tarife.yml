@@ -6,7 +6,7 @@ on:
     - cron: '23 4 * * *'
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: actualizare-tarife
@@ -29,6 +29,11 @@ jobs:
       - name: Instalare dependinte
         run: pip install -r requirements.txt
 
+      - name: Preluare catalog experimental anterior
+        run: |
+          git fetch origin refs/heads/experimental:refs/remotes/origin/experimental
+          git show origin/experimental:data/tarife_experimental.json > data/tarife_experimental.json
+
       - name: Actualizare Eurostat
         run: python scripts/actualizare_eurostat.py
 
@@ -37,6 +42,25 @@ jobs:
 
       - name: Verificare catalog public nemodificat
         run: git diff --exit-code -- tarife.json
+
+      - name: Actualizare ramura experimentala
+        run: |
+          set -e
+          WORK=$(mktemp -d)
+          git worktree add --detach "$WORK" origin/experimental
+          cp data/tarife_experimental.json "$WORK/data/"
+          git -C "$WORK" add -f data/tarife_experimental.json
+
+          if git -C "$WORK" diff --cached --quiet; then
+            echo "Catalog neschimbat. Nu se publica o versiune noua."
+          else
+            git -C "$WORK" config user.name "github-actions[bot]"
+            git -C "$WORK" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git -C "$WORK" commit -m "Actualizare automata catalog experimental"
+            git -C "$WORK" push origin HEAD:experimental
+          fi
+
+          git worktree remove "$WORK"
 
       - name: Salvare rezultat experimental
         uses: actions/upload-artifact@v4
