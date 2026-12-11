@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.tmp
+*.backup_*
+.venv/
+data/lc_lci_lev.json
+data/lc_lci_r2_q.json
+data/tarife_experimental.json

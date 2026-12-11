@@ -1,0 +1,608 @@
+{
+  "version": 8,
+  "status": "experimental",
+  "indirect_percent": 15,
+  "markup_percent": 20,
+  "works": [
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj burlane",
+      "unit": "m",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj folie anticondens",
+      "unit": "m²",
+      "hours": 0.12,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj jgheaburi",
+      "unit": "m",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj structură din lemn",
+      "unit": "m³",
+      "hours": 12.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj tablă cutată",
+      "unit": "m²",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj șipci și contrașipci",
+      "unit": "m²",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj țiglă ceramică",
+      "unit": "m²",
+      "hours": 0.6,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj țiglă metalică",
+      "unit": "m²",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Demontare cofraje",
+      "unit": "m²",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Montaj armături",
+      "unit": "kg",
+      "hours": 0.06,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Montaj cofraje",
+      "unit": "m²",
+      "hours": 0.6,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Preparare beton pe șantier",
+      "unit": "m³",
+      "hours": 2.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Preparare mortar",
+      "unit": "m³",
+      "hours": 2.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Tencuială exterioară",
+      "unit": "m²",
+      "hours": 0.65,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Tencuială interioară",
+      "unit": "m²",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Turnare beton",
+      "unit": "m³",
+      "hours": 1.6,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Turnare șapă",
+      "unit": "m²",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Zidărie BCA",
+      "unit": "m³",
+      "hours": 3.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Zidărie cărămidă",
+      "unit": "m³",
+      "hours": 4.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Astupare șanțuri",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare găuri pentru doze",
+      "unit": "buc.",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere beton",
+      "unit": "buc.",
+      "hours": 0.8,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere zidărie",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare șanț beton",
+      "unit": "m",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare șanț zidărie",
+      "unit": "m",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj bandă LED",
+      "unit": "m",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj cablu electric",
+      "unit": "m",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj conductor împământare",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj corp de iluminat",
+      "unit": "buc.",
+      "hours": 0.6,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj cămin de vizitare",
+      "unit": "buc.",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj electrod împământare",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj platbandă împământare",
+      "unit": "m",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj priză",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj tablou electric",
+      "unit": "buc.",
+      "hours": 4.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj tub protecție",
+      "unit": "m",
+      "hours": 0.12,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj întrerupător",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Electrice",
+      "name": "Măsurare rezistență de dispersie",
+      "unit": "lucrare",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Aplicare amorsă",
+      "unit": "m²",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Aplicare vopsea lavabilă",
+      "unit": "m²",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Chituire rosturi",
+      "unit": "m²",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Glet două straturi",
+      "unit": "m²",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj faianță",
+      "unit": "m²",
+      "hours": 1.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj gresie",
+      "unit": "m²",
+      "hours": 1.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj parchet laminat",
+      "unit": "m²",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj plinte",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj tapet",
+      "unit": "m²",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Pereți despărțitori gips-carton",
+      "unit": "m²",
+      "hours": 1.1,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Placare gips-carton",
+      "unit": "m²",
+      "hours": 0.65,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Tavan suspendat gips-carton",
+      "unit": "m²",
+      "hours": 0.9,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Șlefuire glet",
+      "unit": "m²",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Izolare conducte",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj baterie sanitară",
+      "unit": "buc.",
+      "hours": 0.8,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj conducte apă",
+      "unit": "m",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj conducte canalizare",
+      "unit": "m",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj obiect sanitar",
+      "unit": "buc.",
+      "hours": 2.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj radiator",
+      "unit": "buc.",
+      "hours": 2.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj încălzire în pardoseală",
+      "unit": "m²",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Probă de presiune",
+      "unit": "lucrare",
+      "hours": 2.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Spălare instalație",
+      "unit": "lucrare",
+      "hours": 3.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Instalații",
+      "name": "Umplere și aerisire instalație",
+      "unit": "lucrare",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Aplicare grund",
+      "unit": "m²",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Debitare profile",
+      "unit": "buc.",
+      "hours": 0.12,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Sudură",
+      "unit": "m",
+      "hours": 0.8,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Profile metalice",
+      "name": "Vopsire metal",
+      "unit": "m²",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Scări",
+      "name": "Montaj balustradă",
+      "unit": "m",
+      "hours": 1.2,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Scări",
+      "name": "Placare podest",
+      "unit": "m²",
+      "hours": 1.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Scări",
+      "name": "Placare trepte",
+      "unit": "buc.",
+      "hours": 0.85,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Compactare",
+      "unit": "m²",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Finisare taluz",
+      "unit": "m²",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Săpătură manuală",
+      "unit": "m³",
+      "hours": 3.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Săpătură mecanizată",
+      "unit": "m³",
+      "hours": 0.1,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Transport pământ",
+      "unit": "cursă",
+      "hours": 1.0,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Transport pământ",
+      "unit": "km",
+      "hours": 0.04,
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Umplutură pământ",
+      "unit": "m³",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption"
+    }
+  ]
+}

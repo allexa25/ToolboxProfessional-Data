@@ -1,0 +1,47 @@
+name: Actualizare tarife - experimental
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 4 * * *'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: actualizare-tarife
+  cancel-in-progress: false
+
+jobs:
+  verificare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Descarcare repository
+        uses: actions/checkout@v4
+
+      - name: Configurare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Instalare dependinte
+        run: pip install -r requirements.txt
+
+      - name: Actualizare Eurostat
+        run: python scripts/actualizare_eurostat.py
+
+      - name: Generare catalog experimental
+        run: python scripts/generator_catalog.py
+
+      - name: Verificare catalog public nemodificat
+        run: git diff --exit-code -- tarife.json
+
+      - name: Salvare rezultat experimental
+        uses: actions/upload-artifact@v4
+        with:
+          name: tarife-experimentale
+          path: data/tarife_experimental.json
+          retention-days: 7
+          if-no-files-found: error
