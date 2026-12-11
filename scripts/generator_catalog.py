@@ -121,6 +121,17 @@ if target.exists():
     if candidate["catalog_version"] >= original["catalog_version"]:
         previous = candidate
 
+previous_period = previous.get(
+    "methodology", {}
+).get("reference_quarter")
+
+if previous_period and latest_period < previous_period:
+    raise RuntimeError(
+        f"Regresie statistica: {previous_period} -> {latest_period}"
+    )
+
+print("Verificare regresie statistica: OK")
+
 if comparable(previous) == comparable(catalog):
     print()
     print("Date economice neschimbate.")
