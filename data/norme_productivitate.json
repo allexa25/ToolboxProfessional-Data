@@ -1,18 +1,19 @@
 {
-  "version": 12,
+  "version": 13,
   "status": "experimental",
   "indirect_percent": 15,
   "markup_percent": 20,
   "works": [
     {
       "category": "Acoperișuri",
-      "name": "Montaj burlane",
-      "unit": "m",
-      "hours": 0.3,
+      "name": "Montaj structură din lemn",
+      "unit": "m³",
+      "hours": 12.0,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Trasare, debitare, fixare coliere, montaj burlane si coturi",
-      "excluded": "Montaj jgheaburi, schele, platforme de ridicare"
+      "included": "Masurare, debitare, asamblare si fixare elemente",
+      "excluded": "Tratamente lemn, astereala, ridicare mecanizata",
+      "calculator": "Căpriori"
     },
     {
       "category": "Acoperișuri",
@@ -22,7 +23,19 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Intindere, debitare, suprapunere si fixare folie",
-      "excluded": "Montaj sipci, reparatii suport"
+      "excluded": "Montaj sipci, reparatii suport",
+      "calculator": "Folie anticondens"
+    },
+    {
+      "category": "Acoperișuri",
+      "name": "Montaj burlane",
+      "unit": "m",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, debitare, fixare coliere, montaj burlane si coturi",
+      "excluded": "Montaj jgheaburi, schele, platforme de ridicare",
+      "calculator": "Jgheaburi și burlane"
     },
     {
       "category": "Acoperișuri",
@@ -32,17 +45,41 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Trasare panta, montaj carlige, debitare si imbinare",
-      "excluded": "Montaj burlane, schele"
+      "excluded": "Montaj burlane, schele",
+      "calculator": "Jgheaburi și burlane"
     },
     {
       "category": "Acoperișuri",
-      "name": "Montaj structură din lemn",
-      "unit": "m³",
-      "hours": 12.0,
+      "calculator": "Învelitoare",
+      "name": "Montaj elemente de coamă",
+      "unit": "m",
+      "hours": 0.18,
+      "included": "Trasare, potrivire și fixare coamă",
+      "excluded": "Învelitoare, suport și schele",
       "status": "experimental",
-      "method": "own_assumption",
-      "included": "Masurare, debitare, asamblare si fixare elemente",
-      "excluded": "Tratamente lemn, astereala, ridicare mecanizata"
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "calculator": "Învelitoare",
+      "name": "Montaj elemente de margine",
+      "unit": "m",
+      "hours": 0.15,
+      "included": "Ajustare și fixare elemente de margine",
+      "excluded": "Coamă, streașină și învelitoare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Acoperișuri",
+      "calculator": "Învelitoare",
+      "name": "Montaj elemente de streașină",
+      "unit": "m",
+      "hours": 0.12,
+      "included": "Aliniere și fixare profil de streașină",
+      "excluded": "Jgheaburi, margini și învelitoare",
+      "status": "experimental",
+      "method": "own_assumption"
     },
     {
       "category": "Acoperișuri",
@@ -52,17 +89,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pozitionare, debitare si fixare panouri",
-      "excluded": "Structura suport, folie, accesorii speciale"
-    },
-    {
-      "category": "Acoperișuri",
-      "name": "Montaj șipci și contrașipci",
-      "unit": "m²",
-      "hours": 0.25,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, debitare, aliniere si fixare",
-      "excluded": "Montaj folie si structura principala"
+      "excluded": "Structura suport, folie, accesorii speciale",
+      "calculator": "Învelitoare"
     },
     {
       "category": "Acoperișuri",
@@ -72,7 +100,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pozitionare, debitare si fixare tigle",
-      "excluded": "Structura, folie, sipci, accesorii speciale"
+      "excluded": "Structura, folie, sipci, accesorii speciale",
+      "calculator": "Învelitoare"
     },
     {
       "category": "Acoperișuri",
@@ -82,17 +111,30 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pozitionare, debitare si fixare panouri",
-      "excluded": "Structura, folie, sipci, accesorii speciale"
+      "excluded": "Structura, folie, sipci, accesorii speciale",
+      "calculator": "Învelitoare"
     },
     {
-      "category": "Construcții",
-      "name": "Demontare cofraje",
+      "category": "Acoperișuri",
+      "name": "Montaj șipci și contrașipci",
       "unit": "m²",
       "hours": 0.25,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Desfacere, curatare uzuala si stivuire locala",
-      "excluded": "Transport extern, reparatii cofraje"
+      "included": "Trasare, debitare, aliniere si fixare",
+      "excluded": "Montaj folie si structura principala",
+      "calculator": "Șipci și contrașipci"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Fasonare armături",
+      "unit": "kg",
+      "hours": 0.04,
+      "included": "Măsurare, debitare și îndoire oțel",
+      "excluded": "Montaj, sudură și utilaje",
+      "status": "experimental",
+      "method": "own_assumption"
     },
     {
       "category": "Construcții",
@@ -102,7 +144,41 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pozitionare, legare si montaj armaturi pregatite",
-      "excluded": "Debitare, fasonare, sudura"
+      "excluded": "Debitare, fasonare, sudura",
+      "calculator": "Armături"
+    },
+    {
+      "category": "Construcții",
+      "name": "Turnare beton",
+      "unit": "m³",
+      "hours": 1.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Punere în operă și nivelare",
+      "excluded": "Vibrare, preparare, pompare, cofraje și armături",
+      "calculator": "Beton"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Vibrare beton",
+      "unit": "m³",
+      "hours": 0.3,
+      "included": "Manoperă pentru vibrarea betonului",
+      "excluded": "Turnare, nivelare, echipament și energie",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "name": "Demontare cofraje",
+      "unit": "m²",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Desfacere, curatare uzuala si stivuire locala",
+      "excluded": "Transport extern, reparatii cofraje",
+      "calculator": "Cofraje"
     },
     {
       "category": "Construcții",
@@ -112,7 +188,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Asamblare, aliniere, sprijinire si fixare",
-      "excluded": "Demontare, fabricare panouri speciale"
+      "excluded": "Demontare, fabricare panouri speciale",
+      "calculator": "Cofraje"
     },
     {
       "category": "Construcții",
@@ -122,7 +199,195 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Dozare, alimentare betoniera si amestecare",
-      "excluded": "Turnare, vibrare, transport la distanta"
+      "excluded": "Turnare, vibrare, transport la distanta",
+      "calculator": "Compoziție beton"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Decopertare gresie și faianță",
+      "unit": "m²",
+      "hours": 0.45,
+      "included": "Desprindere plăci și strângere locală",
+      "excluded": "Refacere suport, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Decopertare tencuială",
+      "unit": "m²",
+      "hours": 0.3,
+      "included": "Îndepărtare tencuială și strângere locală",
+      "excluded": "Reparații, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare beton armat",
+      "unit": "m³",
+      "hours": 6.0,
+      "included": "Manoperă demolare și separare armături",
+      "excluded": "Utilaje, sprijiniri, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare beton simplu",
+      "unit": "m³",
+      "hours": 4.0,
+      "included": "Manoperă demolare și strângere locală",
+      "excluded": "Utilaje, sprijiniri, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare zidărie BCA",
+      "unit": "m³",
+      "hours": 1.5,
+      "included": "Desfacere zidărie și strângere locală",
+      "excluded": "Sprijiniri, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare zidărie cărămidă",
+      "unit": "m³",
+      "hours": 2.0,
+      "included": "Desfacere zidărie și strângere locală",
+      "excluded": "Recuperare cărămizi, sprijiniri, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare șapă",
+      "unit": "m²",
+      "hours": 0.4,
+      "included": "Desfacere șapă obișnuită și strângere locală",
+      "excluded": "Finisaj, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demontare gips-carton",
+      "unit": "m²",
+      "hours": 0.35,
+      "included": "Desfacere plăci și profile",
+      "excluded": "Instalații, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demontare parchet",
+      "unit": "m²",
+      "hours": 0.2,
+      "included": "Demontare parchet flotant",
+      "excluded": "Decapare adeziv, încărcare și evacuare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Evacuare moloz",
+      "unit": "m³",
+      "hours": 0.9,
+      "included": "Deplasare manuală pe traseu scurt la punctul de colectare și descărcare",
+      "excluded": "Încărcare inițială, transport auto și taxe",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Încărcare moloz",
+      "unit": "m³",
+      "hours": 0.75,
+      "included": "Încărcare manuală din grămadă în recipient",
+      "excluded": "Deplasare, transport auto și taxe",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Demontare cofraje fundații",
+      "unit": "m²",
+      "hours": 0.25,
+      "included": "Desfacere, curățare și stivuire locală",
+      "excluded": "Montaj și transport",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Fasonare armături fundații",
+      "unit": "kg",
+      "hours": 0.04,
+      "included": "Măsurare, debitare și îndoire oțel",
+      "excluded": "Montaj, sudură și utilaje",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj armături fundații",
+      "unit": "kg",
+      "hours": 0.06,
+      "included": "Poziționare și legare armături pregătite",
+      "excluded": "Fasonare, debitare și sudură",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj cofraje fundații",
+      "unit": "m²",
+      "hours": 0.6,
+      "included": "Asamblare, aliniere, sprijinire și fixare",
+      "excluded": "Demontare și materiale",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Turnare beton de egalizare",
+      "unit": "m³",
+      "hours": 1.0,
+      "included": "Punere în operă și nivelare strat de egalizare",
+      "excluded": "Preparare, pompare și vibrare",
+      "status": "experimental",
+      "method": "own_assumption"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Turnare beton fundații",
+      "unit": "m³",
+      "hours": 1.6,
+      "included": "Punere în operă, vibrare și nivelare în fundații",
+      "excluded": "Preparare, pompare, cofraje și armături",
+      "status": "experimental",
+      "method": "own_assumption"
     },
     {
       "category": "Construcții",
@@ -132,7 +397,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Dozare, alimentare malaxor si amestecare",
-      "excluded": "Aplicare mortar, transport la distanta"
+      "excluded": "Aplicare mortar, transport la distanta",
+      "calculator": "Mortar"
     },
     {
       "category": "Construcții",
@@ -142,7 +408,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Aplicare, nivelare si finisare uzuala",
-      "excluded": "Preparare mortar, reparatii suport, schele"
+      "excluded": "Preparare mortar, reparatii suport, schele",
+      "calculator": "Tencuială"
     },
     {
       "category": "Construcții",
@@ -152,27 +419,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Aplicare, nivelare si finisare uzuala",
-      "excluded": "Preparare mortar, reparatii suport"
-    },
-    {
-      "category": "Construcții",
-      "name": "Turnare beton",
-      "unit": "m³",
-      "hours": 1.6,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Punere in opera, vibrare si nivelare",
-      "excluded": "Preparare beton, pompare, cofraje, armaturi"
-    },
-    {
-      "category": "Construcții",
-      "name": "Turnare șapă",
-      "unit": "m²",
-      "hours": 0.4,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Distribuire, nivelare si finisare sapa uzuala",
-      "excluded": "Preparare mortar, izolatii, armare"
+      "excluded": "Preparare mortar, reparatii suport",
+      "calculator": "Tencuială"
     },
     {
       "category": "Construcții",
@@ -182,7 +430,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Trasare, debitare, asezare si aliniere blocuri",
-      "excluded": "Preparare mortar, stalpi, centuri, buiandrugi"
+      "excluded": "Preparare mortar, stalpi, centuri, buiandrugi",
+      "calculator": "Zidărie"
     },
     {
       "category": "Construcții",
@@ -192,27 +441,19 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Trasare, debitare, asezare si aliniere caramizi",
-      "excluded": "Preparare mortar, stalpi, centuri, buiandrugi"
+      "excluded": "Preparare mortar, stalpi, centuri, buiandrugi",
+      "calculator": "Zidărie"
     },
     {
-      "category": "Electrice",
-      "name": "Astupare șanțuri",
-      "unit": "m",
-      "hours": 0.15,
+      "category": "Construcții",
+      "name": "Turnare șapă",
+      "unit": "m²",
+      "hours": 0.4,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Umplere si nivelare santuri",
-      "excluded": "Glet, slefuire, zugravire"
-    },
-    {
-      "category": "Electrice",
-      "name": "Executare găuri pentru doze",
-      "unit": "buc.",
-      "hours": 0.2,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, gaurire si curatare locas",
-      "excluded": "Montaj doze, reparatii finisaje"
+      "included": "Distribuire, nivelare si finisare sapa uzuala",
+      "excluded": "Preparare mortar, izolatii, armare",
+      "calculator": "Șapă"
     },
     {
       "category": "Electrice",
@@ -222,47 +463,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Trasare si gaurire uzuala",
-      "excluded": "Carotare speciala, etansare"
-    },
-    {
-      "category": "Electrice",
-      "name": "Executare străpungere beton",
-      "unit": "buc.",
-      "hours": 0.8,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare si gaurire beton",
-      "excluded": "Carotare speciala, etansare"
-    },
-    {
-      "category": "Electrice",
-      "name": "Executare străpungere zidărie",
-      "unit": "buc.",
-      "hours": 0.35,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare si gaurire zidarie",
-      "excluded": "Etansare, refacere finisaje"
-    },
-    {
-      "category": "Electrice",
-      "name": "Executare șanț beton",
-      "unit": "m",
-      "hours": 0.5,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, taiere si degajare sant",
-      "excluded": "Astupare, montaj tuburi"
-    },
-    {
-      "category": "Electrice",
-      "name": "Executare șanț zidărie",
-      "unit": "m",
-      "hours": 0.25,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, taiere si degajare sant",
-      "excluded": "Astupare, montaj tuburi"
+      "excluded": "Carotare speciala, etansare",
+      "calculator": ""
     },
     {
       "category": "Electrice",
@@ -272,27 +474,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Debitare, fixare si conectare banda",
-      "excluded": "Montaj alimentator, profile speciale"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj cablu electric",
-      "unit": "m",
-      "hours": 0.08,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Pozitionare si tragere cablu",
-      "excluded": "Montaj tuburi, santuri, aparataj"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj conductor împământare",
-      "unit": "m",
-      "hours": 0.15,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Pozitionare, fixare si conectare conductor",
-      "excluded": "Montaj electrozi, masuratori"
+      "excluded": "Montaj alimentator, profile speciale",
+      "calculator": "Iluminat"
     },
     {
       "category": "Electrice",
@@ -302,37 +485,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Asamblare uzuala, fixare si conectare",
-      "excluded": "Executare trasee, sisteme speciale"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj cămin de vizitare",
-      "unit": "buc.",
-      "hours": 1.5,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Pozitionare, montaj si aliniere camin",
-      "excluded": "Sapaturi, umpluturi"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj electrod împământare",
-      "unit": "buc.",
-      "hours": 0.75,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Pozitionare, introducere si conectare electrod",
-      "excluded": "Sapaturi, masuratori"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj platbandă împământare",
-      "unit": "m",
-      "hours": 0.2,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Debitare, pozitionare si imbinare",
-      "excluded": "Sapaturi, electrozi, masuratori"
+      "excluded": "Executare trasee, sisteme speciale",
+      "calculator": "Iluminat"
     },
     {
       "category": "Electrice",
@@ -342,27 +496,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Fixare mecanism, conectare si verificare",
-      "excluded": "Montaj doza, trasee electrice"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj tablou electric",
-      "unit": "buc.",
-      "hours": 4.0,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Fixare, echipare si conectare tablou rezidential uzual",
-      "excluded": "Proiectare, trasee, verificari speciale"
-    },
-    {
-      "category": "Electrice",
-      "name": "Montaj tub protecție",
-      "unit": "m",
-      "hours": 0.12,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Debitare, pozitionare si fixare tub",
-      "excluded": "Executare santuri, tragere cabluri"
+      "excluded": "Montaj doza, trasee electrice",
+      "calculator": "Prize și întrerupătoare"
     },
     {
       "category": "Electrice",
@@ -372,7 +507,85 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Fixare mecanism, conectare si verificare",
-      "excluded": "Montaj doza, trasee electrice"
+      "excluded": "Montaj doza, trasee electrice",
+      "calculator": "Prize și întrerupătoare"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj tablou electric",
+      "unit": "buc.",
+      "hours": 4.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare, echipare si conectare tablou rezidential uzual",
+      "excluded": "Proiectare, trasee, verificari speciale",
+      "calculator": "Tablou electric"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj cablu electric",
+      "unit": "m",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Montaj tuburi, santuri, aparataj",
+      "calculator": "Trasee electrice"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj tub protecție",
+      "unit": "m",
+      "hours": 0.12,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare si fixare tub",
+      "excluded": "Executare santuri, tragere cabluri",
+      "calculator": "Trasee electrice"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj conductor împământare",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, fixare si conectare conductor",
+      "excluded": "Montaj electrozi, masuratori",
+      "calculator": "Împământare"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj cămin de vizitare",
+      "unit": "buc.",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, montaj si aliniere camin",
+      "excluded": "Sapaturi, umpluturi",
+      "calculator": "Împământare"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj electrod împământare",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, introducere si conectare electrod",
+      "excluded": "Sapaturi, masuratori",
+      "calculator": "Împământare"
+    },
+    {
+      "category": "Electrice",
+      "name": "Montaj platbandă împământare",
+      "unit": "m",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare si imbinare",
+      "excluded": "Sapaturi, electrozi, masuratori",
+      "calculator": "Împământare"
     },
     {
       "category": "Electrice",
@@ -382,27 +595,74 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pregatire, masurare si consemnare rezultat",
-      "excluded": "Remedierea instalatiei, deplasare, cost aparatura"
+      "excluded": "Remedierea instalatiei, deplasare, cost aparatura",
+      "calculator": "Împământare"
     },
     {
-      "category": "Finisaje",
-      "name": "Aplicare amorsă",
-      "unit": "m²",
-      "hours": 0.08,
+      "category": "Electrice",
+      "name": "Astupare șanțuri",
+      "unit": "m",
+      "hours": 0.15,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Aplicare unui strat de amorsa",
-      "excluded": "Reparatii, curatare intensiva"
+      "included": "Umplere si nivelare santuri",
+      "excluded": "Glet, slefuire, zugravire",
+      "calculator": "Șanțuri și străpungeri"
     },
     {
-      "category": "Finisaje",
-      "name": "Aplicare vopsea lavabilă",
-      "unit": "m²",
+      "category": "Electrice",
+      "name": "Executare găuri pentru doze",
+      "unit": "buc.",
       "hours": 0.2,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Aplicare doua straturi de vopsea",
-      "excluded": "Amorsare, gletuire, slefuire"
+      "included": "Trasare, gaurire si curatare locas",
+      "excluded": "Montaj doze, reparatii finisaje",
+      "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere beton",
+      "unit": "buc.",
+      "hours": 0.8,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare si gaurire beton",
+      "excluded": "Carotare speciala, etansare",
+      "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare străpungere zidărie",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare si gaurire zidarie",
+      "excluded": "Etansare, refacere finisaje",
+      "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare șanț beton",
+      "unit": "m",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere si degajare sant",
+      "excluded": "Astupare, montaj tuburi",
+      "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "name": "Executare șanț zidărie",
+      "unit": "m",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere si degajare sant",
+      "excluded": "Astupare, montaj tuburi",
+      "calculator": "Șanțuri și străpungeri"
     },
     {
       "category": "Finisaje",
@@ -412,67 +672,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Preparare chit, aplicare si curatare",
-      "excluded": "Montaj placi, rosturi speciale"
-    },
-    {
-      "category": "Finisaje",
-      "name": "Glet două straturi",
-      "unit": "m²",
-      "hours": 0.45,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Preparare si aplicare doua straturi de glet",
-      "excluded": "Amorsare, slefuire, zugravire"
-    },
-    {
-      "category": "Finisaje",
-      "name": "Montaj faianță",
-      "unit": "m²",
-      "hours": 1.2,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, debitare, aplicare adeziv si montaj",
-      "excluded": "Chituire, hidroizolatie, nivelare suport"
-    },
-    {
-      "category": "Finisaje",
-      "name": "Montaj gresie",
-      "unit": "m²",
-      "hours": 1.0,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, debitare, aplicare adeziv si montaj",
-      "excluded": "Chituire, hidroizolatie, nivelare suport"
-    },
-    {
-      "category": "Finisaje",
-      "name": "Montaj parchet laminat",
-      "unit": "m²",
-      "hours": 0.4,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Montaj folie suport, debitare si imbinare parchet",
-      "excluded": "Montaj plinte, nivelare pardoseala"
-    },
-    {
-      "category": "Finisaje",
-      "name": "Montaj plinte",
-      "unit": "m",
-      "hours": 0.15,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Masurare, debitare, fixare si imbinare",
-      "excluded": "Reparatii pereti, montaj parchet"
-    },
-    {
-      "category": "Finisaje",
-      "name": "Montaj tapet",
-      "unit": "m²",
-      "hours": 0.4,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Trasare, debitare, aplicare adeziv si tapet",
-      "excluded": "Indepartare tapet vechi, pregatire suport"
+      "excluded": "Montaj placi, rosturi speciale",
+      "calculator": "Chit de rosturi"
     },
     {
       "category": "Finisaje",
@@ -482,7 +683,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Montaj structura si placare simpla pe ambele fete",
-      "excluded": "Izolatie, chituire, gletuire, zugravire"
+      "excluded": "Izolatie, chituire, gletuire, zugravire",
+      "calculator": "Gips-carton"
     },
     {
       "category": "Finisaje",
@@ -492,7 +694,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Montaj structura simpla si placare pe o fata",
-      "excluded": "Izolatie, chituire, gletuire"
+      "excluded": "Izolatie, chituire, gletuire",
+      "calculator": "Gips-carton"
     },
     {
       "category": "Finisaje",
@@ -502,7 +705,19 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Montaj structura suspendata si placare simpla",
-      "excluded": "Izolatie, chituire, finisaje, iluminat"
+      "excluded": "Izolatie, chituire, finisaje, iluminat",
+      "calculator": "Gips-carton"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Glet două straturi",
+      "unit": "m²",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Preparare si aplicare doua straturi de glet",
+      "excluded": "Amorsare, slefuire, zugravire",
+      "calculator": "Glet"
     },
     {
       "category": "Finisaje",
@@ -512,17 +727,85 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Slefuire si indepartare uzuala a prafului",
-      "excluded": "Aplicare glet, amorsare, zugravire"
+      "excluded": "Aplicare glet, amorsare, zugravire",
+      "calculator": "Glet"
     },
     {
-      "category": "Instalații",
-      "name": "Izolare conducte",
+      "category": "Finisaje",
+      "name": "Montaj faianță",
+      "unit": "m²",
+      "hours": 1.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, debitare, aplicare adeziv si montaj",
+      "excluded": "Chituire, hidroizolatie, nivelare suport",
+      "calculator": "Gresie și faianță"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj gresie",
+      "unit": "m²",
+      "hours": 1.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, debitare, aplicare adeziv si montaj",
+      "excluded": "Chituire, hidroizolatie, nivelare suport",
+      "calculator": "Gresie și faianță"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj parchet laminat",
+      "unit": "m²",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montaj folie suport, debitare si imbinare parchet",
+      "excluded": "Montaj plinte, nivelare pardoseala",
+      "calculator": "Parchet"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj plinte",
       "unit": "m",
       "hours": 0.15,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Masurare, debitare, montaj si imbinare izolatie",
-      "excluded": "Montaj conducte, protectie mecanica speciala"
+      "included": "Masurare, debitare, fixare si imbinare",
+      "excluded": "Reparatii pereti, montaj parchet",
+      "calculator": "Plinte"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Montaj tapet",
+      "unit": "m²",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, debitare, aplicare adeziv si tapet",
+      "excluded": "Indepartare tapet vechi, pregatire suport",
+      "calculator": "Tapet"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Aplicare amorsă",
+      "unit": "m²",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Aplicare unui strat de amorsa",
+      "excluded": "Reparatii, curatare intensiva",
+      "calculator": "Zugrăveli"
+    },
+    {
+      "category": "Finisaje",
+      "name": "Aplicare vopsea lavabilă",
+      "unit": "m²",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Aplicare doua straturi de vopsea",
+      "excluded": "Amorsare, gletuire, slefuire",
+      "calculator": "Zugrăveli"
     },
     {
       "category": "Instalații",
@@ -532,27 +815,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Fixare, racordare si verificare etanseitate",
-      "excluded": "Modificare trasee, montaj obiect sanitar"
-    },
-    {
-      "category": "Instalații",
-      "name": "Montaj conducte apă",
-      "unit": "m",
-      "hours": 0.35,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Masurare, debitare, imbinare si fixare conducte",
-      "excluded": "Santuri, izolatie, proba generala de presiune"
-    },
-    {
-      "category": "Instalații",
-      "name": "Montaj conducte canalizare",
-      "unit": "m",
-      "hours": 0.4,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Debitare, imbinare, fixare si reglare panta",
-      "excluded": "Sapaturi, strapungeri, umpluturi"
+      "excluded": "Modificare trasee, montaj obiect sanitar",
+      "calculator": ""
     },
     {
       "category": "Instalații",
@@ -562,27 +826,41 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pozitionare, fixare si racordare obiect sanitar",
-      "excluded": "Montaj baterie, modificare trasee"
+      "excluded": "Montaj baterie, modificare trasee",
+      "calculator": ""
     },
     {
       "category": "Instalații",
-      "name": "Montaj radiator",
-      "unit": "buc.",
-      "hours": 2.5,
+      "name": "Montaj conducte apă",
+      "unit": "m",
+      "hours": 0.35,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Montaj console, radiator, armaturi si racordare",
-      "excluded": "Executare trasee, umplere generala instalatie"
+      "included": "Masurare, debitare, imbinare si fixare conducte",
+      "excluded": "Santuri, izolatie, proba generala de presiune",
+      "calculator": "Alimentare cu apă"
     },
     {
       "category": "Instalații",
-      "name": "Montaj încălzire în pardoseală",
-      "unit": "m²",
-      "hours": 0.45,
+      "name": "Montaj conducte canalizare",
+      "unit": "m",
+      "hours": 0.4,
       "status": "experimental",
       "method": "own_assumption",
-      "included": "Trasare, pozitionare si fixare circuite",
-      "excluded": "Izolatie suport, distribuitor, sapa, proba presiune"
+      "included": "Debitare, imbinare, fixare si reglare panta",
+      "excluded": "Sapaturi, strapungeri, umpluturi",
+      "calculator": "Canalizare"
+    },
+    {
+      "category": "Instalații",
+      "name": "Izolare conducte",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Masurare, debitare, montaj si imbinare izolatie",
+      "excluded": "Montaj conducte, protectie mecanica speciala",
+      "calculator": "Izolație conducte"
     },
     {
       "category": "Instalații",
@@ -592,7 +870,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pregatire, presurizare, verificare si consemnare",
-      "excluded": "Remedieri, cost aparatura, deplasare"
+      "excluded": "Remedieri, cost aparatura, deplasare",
+      "calculator": "Volum instalație"
     },
     {
       "category": "Instalații",
@@ -602,7 +881,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Racordare, circulatie agent de spalare si evacuare",
-      "excluded": "Reparatii, substante chimice, cost echipamente"
+      "excluded": "Reparatii, substante chimice, cost echipamente",
+      "calculator": "Volum instalație"
     },
     {
       "category": "Instalații",
@@ -612,7 +892,30 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Umplere, aerisire si verificare initiala",
-      "excluded": "Spalare, echilibrare hidraulica, remedieri"
+      "excluded": "Spalare, echilibrare hidraulica, remedieri",
+      "calculator": "Volum instalație"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj radiator",
+      "unit": "buc.",
+      "hours": 2.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montaj console, radiator, armaturi si racordare",
+      "excluded": "Executare trasee, umplere generala instalatie",
+      "calculator": "Încălzire cu radiatoare"
+    },
+    {
+      "category": "Instalații",
+      "name": "Montaj încălzire în pardoseală",
+      "unit": "m²",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, pozitionare si fixare circuite",
+      "excluded": "Izolatie suport, distribuitor, sapa, proba presiune",
+      "calculator": "Încălzire în pardoseală"
     },
     {
       "category": "Profile metalice",
@@ -622,7 +925,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Aplicare unui strat de grund pe suport pregatit",
-      "excluded": "Sablare, indepartare rugina, vopsire finala"
+      "excluded": "Sablare, indepartare rugina, vopsire finala",
+      "calculator": ""
     },
     {
       "category": "Profile metalice",
@@ -632,7 +936,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Masurare, pozitionare, debitare si debavurare uzuala",
-      "excluded": "Gaurire, sudura, prelucrari speciale"
+      "excluded": "Gaurire, sudura, prelucrari speciale",
+      "calculator": ""
     },
     {
       "category": "Profile metalice",
@@ -642,7 +947,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Pozitionare locala si executare cordon uzual",
-      "excluded": "Debitare, pregatire complexa, control nedistructiv"
+      "excluded": "Debitare, pregatire complexa, control nedistructiv",
+      "calculator": ""
     },
     {
       "category": "Profile metalice",
@@ -652,7 +958,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Aplicare unui strat de vopsea pe suport pregatit",
-      "excluded": "Grund, sablare, indepartare rugina"
+      "excluded": "Grund, sablare, indepartare rugina",
+      "calculator": ""
     },
     {
       "category": "Scări",
@@ -662,7 +969,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Trasare, pozitionare, aliniere si fixare",
-      "excluded": "Fabricare balustrada, vopsire, reparatii suport"
+      "excluded": "Fabricare balustrada, vopsire, reparatii suport",
+      "calculator": "Balustrade"
     },
     {
       "category": "Scări",
@@ -672,7 +980,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Trasare, debitare, aplicare adeziv si placare",
-      "excluded": "Chituire, nivelare suport, hidroizolatie"
+      "excluded": "Chituire, nivelare suport, hidroizolatie",
+      "calculator": "Placare trepte"
     },
     {
       "category": "Scări",
@@ -682,7 +991,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Debitare si placare treapta si contratreapta",
-      "excluded": "Chituire, reparatii suport, profile speciale"
+      "excluded": "Chituire, reparatii suport, profile speciale",
+      "calculator": "Placare trepte"
     },
     {
       "category": "Terasamente",
@@ -692,17 +1002,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Manopera operatorului pentru compactarea unui strat",
-      "excluded": "Utilaj, combustibil, material, verificari de laborator"
-    },
-    {
-      "category": "Terasamente",
-      "name": "Finisare taluz",
-      "unit": "m²",
-      "hours": 0.3,
-      "status": "experimental",
-      "method": "own_assumption",
-      "included": "Profilare si nivelare manuala a suprafetei",
-      "excluded": "Sapatura principala, consolidare, protectie antieroziva"
+      "excluded": "Utilaj, combustibil, material, verificari de laborator",
+      "calculator": "Compactare"
     },
     {
       "category": "Terasamente",
@@ -712,7 +1013,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Sapat si depozitat local pamant obisnuit",
-      "excluded": "Transport, sprijiniri, epuismente, roca"
+      "excluded": "Transport, sprijiniri, epuismente, roca",
+      "calculator": "Săpături"
     },
     {
       "category": "Terasamente",
@@ -722,7 +1024,19 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Exclusiv manopera operatorului de utilaj",
-      "excluded": "Excavator, combustibil, transport, sprijiniri"
+      "excluded": "Excavator, combustibil, transport, sprijiniri",
+      "calculator": "Săpături"
+    },
+    {
+      "category": "Terasamente",
+      "name": "Finisare taluz",
+      "unit": "m²",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Profilare si nivelare manuala a suprafetei",
+      "excluded": "Sapatura principala, consolidare, protectie antieroziva",
+      "calculator": "Taluzuri"
     },
     {
       "category": "Terasamente",
@@ -732,7 +1046,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Exclusiv manopera soferului pentru o cursa estimata la o ora",
-      "excluded": "Autovehicul, combustibil, taxe, incarcare mecanizata"
+      "excluded": "Autovehicul, combustibil, taxe, incarcare mecanizata",
+      "calculator": "Transport pământ"
     },
     {
       "category": "Terasamente",
@@ -742,7 +1057,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Exclusiv manopera soferului la viteza medie estimata de 25 km/h",
-      "excluded": "Autovehicul, combustibil, taxe, stationare"
+      "excluded": "Autovehicul, combustibil, taxe, stationare",
+      "calculator": "Transport pământ"
     },
     {
       "category": "Terasamente",
@@ -752,7 +1068,8 @@
       "status": "experimental",
       "method": "own_assumption",
       "included": "Distribuire si nivelare manuala a materialului",
-      "excluded": "Material, transport, compactare, utilaje"
+      "excluded": "Material, transport, compactare, utilaje",
+      "calculator": "Umpluturi"
     }
   ],
   "methodology": {
@@ -780,5 +1097,6 @@
       "Nu reprezinta tarife comerciale colectate",
       "Productivitatea reala depinde de conditiile lucrarii"
     ]
-  }
+  },
+  "beton_total_ore": 1.6
 }
