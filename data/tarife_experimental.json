@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 4,
+  "catalog_version": 5,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 14,
+    "norms_version": 15,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -1101,9 +1101,117 @@
     {
       "category": "Instalații",
       "calculator": "",
+      "name": "Montaj boiler electric – partea sanitară",
+      "unit": "buc.",
+      "price": "260.23",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "",
       "name": "Montaj obiect sanitar",
       "unit": "buc.",
       "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "",
+      "name": "Montaj pompă de circulație",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "",
+      "name": "Montaj vas de expansiune",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj apometru",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte PEX/multistrat peste Ø32 mm",
+      "unit": "m",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte PEX/multistrat până la Ø32 mm",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte PPR peste Ø63 mm",
+      "unit": "m",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte PPR Ø20–32 mm",
+      "unit": "m",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte PPR Ø40–63 mm",
+      "unit": "m",
+      "price": "43.37",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
@@ -1124,6 +1232,126 @@
     },
     {
       "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte cupru peste Ø28 mm",
+      "unit": "m",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj conducte cupru până la Ø28 mm",
+      "unit": "m",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj distribuitor apă",
+      "unit": "buc.",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj filtru apă",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj reductor presiune",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Alimentare cu apă",
+      "name": "Montaj robinet de trecere",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Canalizare",
+      "name": "Montaj canalizare peste Ø160 mm",
+      "unit": "m",
+      "price": "73.73",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Canalizare",
+      "name": "Montaj canalizare până la Ø50 mm",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Canalizare",
+      "name": "Montaj canalizare Ø peste 110–160 mm",
+      "unit": "m",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Canalizare",
+      "name": "Montaj canalizare Ø peste 50–110 mm",
+      "unit": "m",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
       "calculator": "Canalizare",
       "name": "Montaj conducte canalizare",
       "unit": "m",
@@ -1136,10 +1364,262 @@
     },
     {
       "category": "Instalații",
+      "calculator": "Canalizare",
+      "name": "Montaj piesă de curățare canalizare",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
       "calculator": "Izolație conducte",
       "name": "Izolare conducte",
       "unit": "m",
       "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Izolație conducte",
+      "name": "Izolare conducte peste Ø63 mm",
+      "unit": "m",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Izolație conducte",
+      "name": "Izolare conducte până la Ø32 mm",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Izolație conducte",
+      "name": "Izolare conducte Ø peste 32–63 mm",
+      "unit": "m",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Demontare obiect sanitar",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj baterie bucătărie",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj baterie cadă/duș",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj baterie lavoar",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj baterie încastrată",
+      "unit": "buc.",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj bideu",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj cabină de duș",
+      "unit": "buc.",
+      "price": "346.98",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj cadru WC încastrat",
+      "unit": "buc.",
+      "price": "260.23",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj cadă",
+      "unit": "buc.",
+      "price": "260.23",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj chiuvetă bucătărie",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj cădiță de duș",
+      "unit": "buc.",
+      "price": "216.86",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj lavoar",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj rigolă de duș",
+      "unit": "buc.",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj robinet colțar",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj vas WC pe pardoseală",
+      "unit": "buc.",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Montaj vas WC suspendat",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Obiecte sanitare",
+      "name": "Racordare mașină de spălat",
+      "unit": "buc.",
+      "price": "43.37",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
@@ -1185,9 +1665,69 @@
     {
       "category": "Instalații",
       "calculator": "Încălzire cu radiatoare",
+      "name": "Demontare radiator",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Încălzire cu radiatoare",
+      "name": "Montaj cap termostatic",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Încălzire cu radiatoare",
       "name": "Montaj radiator",
       "unit": "buc.",
       "price": "216.86",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Încălzire în pardoseală",
+      "name": "Montaj distribuitor încălzire",
+      "unit": "buc.",
+      "price": "260.23",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Încălzire în pardoseală",
+      "name": "Montaj izolație suport încălzire în pardoseală",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Instalații",
+      "calculator": "Încălzire în pardoseală",
+      "name": "Montaj racord circuit distribuitor",
+      "unit": "circuit",
+      "price": "43.37",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
