@@ -1,0 +1,950 @@
+[
+  [
+    "Acoperișuri",
+    "Căpriori",
+    "Montaj structură din lemn",
+    "m³"
+  ],
+  [
+    "Acoperișuri",
+    "Folie anticondens",
+    "Montaj folie anticondens",
+    "m²"
+  ],
+  [
+    "Acoperișuri",
+    "Jgheaburi și burlane",
+    "Montaj burlane",
+    "m"
+  ],
+  [
+    "Acoperișuri",
+    "Jgheaburi și burlane",
+    "Montaj jgheaburi",
+    "m"
+  ],
+  [
+    "Acoperișuri",
+    "Învelitoare",
+    "Montaj elemente de coamă",
+    "m"
+  ],
+  [
+    "Acoperișuri",
+    "Învelitoare",
+    "Montaj elemente de margine",
+    "m"
+  ],
+  [
+    "Acoperișuri",
+    "Învelitoare",
+    "Montaj elemente de streașină",
+    "m"
+  ],
+  [
+    "Acoperișuri",
+    "Învelitoare",
+    "Montaj tablă cutată",
+    "m²"
+  ],
+  [
+    "Acoperișuri",
+    "Învelitoare",
+    "Montaj țiglă ceramică",
+    "m²"
+  ],
+  [
+    "Acoperișuri",
+    "Învelitoare",
+    "Montaj țiglă metalică",
+    "m²"
+  ],
+  [
+    "Acoperișuri",
+    "Șipci și contrașipci",
+    "Montaj șipci și contrașipci",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Armături",
+    "Fasonare armături",
+    "kg"
+  ],
+  [
+    "Construcții",
+    "Armături",
+    "Montaj armături",
+    "kg"
+  ],
+  [
+    "Construcții",
+    "Beton",
+    "Turnare beton",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Beton",
+    "Vibrare beton",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Cofraje",
+    "Demontare cofraje",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Cofraje",
+    "Montaj cofraje",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Compoziție beton",
+    "Preparare beton pe șantier",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Decopertare gresie și faianță",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Decopertare tencuială",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demolare beton armat",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demolare beton simplu",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demolare zidărie BCA",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demolare zidărie cărămidă",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demolare șapă",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demontare gips-carton",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Demontare parchet",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Evacuare moloz",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Demolări",
+    "Încărcare moloz",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Fundații",
+    "Demontare cofraje fundații",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Fundații",
+    "Fasonare armături fundații",
+    "kg"
+  ],
+  [
+    "Construcții",
+    "Fundații",
+    "Montaj armături fundații",
+    "kg"
+  ],
+  [
+    "Construcții",
+    "Fundații",
+    "Montaj cofraje fundații",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Fundații",
+    "Turnare beton de egalizare",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Fundații",
+    "Turnare beton fundații",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Mortar",
+    "Preparare mortar",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Tencuială",
+    "Tencuială exterioară",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Tencuială",
+    "Tencuială interioară",
+    "m²"
+  ],
+  [
+    "Construcții",
+    "Zidărie",
+    "Zidărie BCA",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Zidărie",
+    "Zidărie cărămidă",
+    "m³"
+  ],
+  [
+    "Construcții",
+    "Șapă",
+    "Turnare șapă",
+    "m²"
+  ],
+  [
+    "Electrice",
+    "",
+    "Executare străpungere",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Iluminat",
+    "Montaj bandă LED",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Iluminat",
+    "Montaj corp de iluminat",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Prize și întrerupătoare",
+    "Montaj priză",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Prize și întrerupătoare",
+    "Montaj întrerupător",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj alte aparate modulare",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj descărcător supratensiune",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj diferențial bipolar",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj diferențial tetrapolar",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj disjunctor bipolar",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj disjunctor monopolar",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj disjunctor tetrapolar",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj disjunctor tripolar",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 109–144 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 13–24 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 25–36 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 37–54 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 4–12 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 55–72 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric 73–108 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Tablou electric",
+    "Montaj tablou electric peste 144 module",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Trasee electrice",
+    "Montaj cablu electric",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Trasee electrice",
+    "Montaj tub protecție",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Împământare",
+    "Montaj conductor împământare",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Împământare",
+    "Montaj cămin de vizitare",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Împământare",
+    "Montaj electrod împământare",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Împământare",
+    "Montaj platbandă împământare",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Împământare",
+    "Măsurare rezistență de dispersie",
+    "lucrare"
+  ],
+  [
+    "Electrice",
+    "Șanțuri și străpungeri",
+    "Astupare șanțuri",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Șanțuri și străpungeri",
+    "Executare găuri pentru doze",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Șanțuri și străpungeri",
+    "Executare străpungere beton",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Șanțuri și străpungeri",
+    "Executare străpungere zidărie",
+    "buc."
+  ],
+  [
+    "Electrice",
+    "Șanțuri și străpungeri",
+    "Executare șanț beton",
+    "m"
+  ],
+  [
+    "Electrice",
+    "Șanțuri și străpungeri",
+    "Executare șanț zidărie",
+    "m"
+  ],
+  [
+    "Finisaje",
+    "Chit de rosturi",
+    "Chituire rosturi",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Gips-carton",
+    "Pereți despărțitori gips-carton",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Gips-carton",
+    "Placare gips-carton",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Gips-carton",
+    "Tavan suspendat gips-carton",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Glet",
+    "Glet două straturi",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Glet",
+    "Șlefuire glet",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Gresie și faianță",
+    "Montaj faianță",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Gresie și faianță",
+    "Montaj gresie",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Parchet",
+    "Montaj parchet laminat",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Plinte",
+    "Montaj plinte",
+    "m"
+  ],
+  [
+    "Finisaje",
+    "Tapet",
+    "Montaj tapet",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Zugrăveli",
+    "Aplicare amorsă",
+    "m²"
+  ],
+  [
+    "Finisaje",
+    "Zugrăveli",
+    "Aplicare vopsea lavabilă",
+    "m²"
+  ],
+  [
+    "Instalații",
+    "",
+    "Montaj baterie sanitară",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "",
+    "Montaj boiler electric – partea sanitară",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "",
+    "Montaj obiect sanitar",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "",
+    "Montaj pompă de circulație",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "",
+    "Montaj vas de expansiune",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj apometru",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte PEX/multistrat peste Ø32 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte PEX/multistrat până la Ø32 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte PPR peste Ø63 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte PPR Ø20–32 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte PPR Ø40–63 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte apă",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte cupru peste Ø28 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj conducte cupru până la Ø28 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj distribuitor apă",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj filtru apă",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj reductor presiune",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Alimentare cu apă",
+    "Montaj robinet de trecere",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Canalizare",
+    "Montaj canalizare peste Ø160 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Canalizare",
+    "Montaj canalizare până la Ø50 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Canalizare",
+    "Montaj canalizare Ø peste 110–160 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Canalizare",
+    "Montaj canalizare Ø peste 50–110 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Canalizare",
+    "Montaj conducte canalizare",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Canalizare",
+    "Montaj piesă de curățare canalizare",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Izolație conducte",
+    "Izolare conducte",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Izolație conducte",
+    "Izolare conducte peste Ø63 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Izolație conducte",
+    "Izolare conducte până la Ø32 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Izolație conducte",
+    "Izolare conducte Ø peste 32–63 mm",
+    "m"
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Demontare obiect sanitar",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj baterie bucătărie",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj baterie cadă/duș",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj baterie lavoar",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj baterie încastrată",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj bideu",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj cabină de duș",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj cadru WC încastrat",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj cadă",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj chiuvetă bucătărie",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj cădiță de duș",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj lavoar",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj rigolă de duș",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj robinet colțar",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj vas WC pe pardoseală",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Montaj vas WC suspendat",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Obiecte sanitare",
+    "Racordare mașină de spălat",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Volum instalație",
+    "Probă de presiune",
+    "lucrare"
+  ],
+  [
+    "Instalații",
+    "Volum instalație",
+    "Spălare instalație",
+    "lucrare"
+  ],
+  [
+    "Instalații",
+    "Volum instalație",
+    "Umplere și aerisire instalație",
+    "lucrare"
+  ],
+  [
+    "Instalații",
+    "Încălzire cu radiatoare",
+    "Demontare radiator",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Încălzire cu radiatoare",
+    "Montaj cap termostatic",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Încălzire cu radiatoare",
+    "Montaj radiator",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Încălzire în pardoseală",
+    "Montaj distribuitor încălzire",
+    "buc."
+  ],
+  [
+    "Instalații",
+    "Încălzire în pardoseală",
+    "Montaj izolație suport încălzire în pardoseală",
+    "m²"
+  ],
+  [
+    "Instalații",
+    "Încălzire în pardoseală",
+    "Montaj racord circuit distribuitor",
+    "circuit"
+  ],
+  [
+    "Instalații",
+    "Încălzire în pardoseală",
+    "Montaj încălzire în pardoseală",
+    "m²"
+  ],
+  [
+    "Profile metalice",
+    "",
+    "Aplicare grund",
+    "m²"
+  ],
+  [
+    "Profile metalice",
+    "",
+    "Debitare profile",
+    "buc."
+  ],
+  [
+    "Profile metalice",
+    "",
+    "Sudură",
+    "m"
+  ],
+  [
+    "Profile metalice",
+    "",
+    "Vopsire metal",
+    "m²"
+  ],
+  [
+    "Scări",
+    "Balustrade",
+    "Montaj balustradă",
+    "m"
+  ],
+  [
+    "Scări",
+    "Placare trepte",
+    "Placare podest",
+    "m²"
+  ],
+  [
+    "Scări",
+    "Placare trepte",
+    "Placare trepte",
+    "buc."
+  ],
+  [
+    "Terasamente",
+    "Compactare",
+    "Compactare",
+    "m²"
+  ],
+  [
+    "Terasamente",
+    "Săpături",
+    "Săpătură manuală",
+    "m³"
+  ],
+  [
+    "Terasamente",
+    "Săpături",
+    "Săpătură mecanizată",
+    "m³"
+  ],
+  [
+    "Terasamente",
+    "Taluzuri",
+    "Finisare taluz",
+    "m²"
+  ],
+  [
+    "Terasamente",
+    "Transport pământ",
+    "Transport pământ",
+    "cursă"
+  ],
+  [
+    "Terasamente",
+    "Transport pământ",
+    "Transport pământ",
+    "km"
+  ],
+  [
+    "Terasamente",
+    "Umpluturi",
+    "Umplutură pământ",
+    "m³"
+  ]
+]
