@@ -1,5 +1,5 @@
 {
-  "version": 13,
+  "version": 14,
   "status": "experimental",
   "indirect_percent": 15,
   "markup_percent": 20,
@@ -512,6 +512,94 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj alte aparate modulare",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj descărcător supratensiune",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj diferențial bipolar",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj diferențial tetrapolar",
+      "unit": "buc.",
+      "hours": 0.6,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor bipolar",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor monopolar",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor tetrapolar",
+      "unit": "buc.",
+      "hours": 0.55,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor tripolar",
+      "unit": "buc.",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Montare aparat modular si conectare electrica",
+      "excluded": "Materiale, montaj carcasa, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
       "name": "Montaj tablou electric",
       "unit": "buc.",
       "hours": 4.0,
@@ -520,6 +608,94 @@
       "included": "Fixare, echipare si conectare tablou rezidential uzual",
       "excluded": "Proiectare, trasee, verificari speciale",
       "calculator": "Tablou electric"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 109–144 module",
+      "unit": "buc.",
+      "hours": 2.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 13–24 module",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 25–36 module",
+      "unit": "buc.",
+      "hours": 1.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 37–54 module",
+      "unit": "buc.",
+      "hours": 1.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 4–12 module",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 55–72 module",
+      "unit": "buc.",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 73–108 module",
+      "unit": "buc.",
+      "hours": 2.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric peste 144 module",
+      "unit": "buc.",
+      "hours": 3.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare carcasa tablou electric",
+      "excluded": "Aparataj, conectare, zidarie, proiectare, verificari speciale"
     },
     {
       "category": "Electrice",

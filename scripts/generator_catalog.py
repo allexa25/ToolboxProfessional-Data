@@ -35,9 +35,9 @@ def compare(obj):
 
 cfg = read(folder/'norme_productivitate.json')
 works = cfg['works']
-expected = [tuple(k) for k in read(folder/'lucrari_v20.json')]
-check(0 < len(expected) <= 2000 and len(set(expected)) == len(expected), 'Manifest V20 invalid')
-check(sorted(key(r) for r in works) == sorted(expected), 'Norme lipsă, duplicate sau străine de V20')
+expected = [tuple(k) for k in read(folder/'lucrari_v21.json')]
+check(0 < len(expected) <= 2000 and len(set(expected)) == len(expected), 'Manifest V21 invalid')
+check(sorted(key(r) for r in works) == sorted(expected), 'Norme lipsă, duplicate sau străine de V21')
 check(cfg['status']=='experimental', 'Statut invalid')
 public = read(root/'tarife.json')
 previous = read(target) if target.exists() else public
