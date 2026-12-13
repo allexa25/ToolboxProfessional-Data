@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 3,
+  "catalog_version": 4,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 13,
+    "norms_version": 14,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -573,9 +573,201 @@
     {
       "category": "Electrice",
       "calculator": "Tablou electric",
+      "name": "Montaj alte aparate modulare",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj descărcător supratensiune",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj diferențial bipolar",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj diferențial tetrapolar",
+      "unit": "buc.",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor bipolar",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor monopolar",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor tetrapolar",
+      "unit": "buc.",
+      "price": "47.71",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj disjunctor tripolar",
+      "unit": "buc.",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
       "name": "Montaj tablou electric",
       "unit": "buc.",
       "price": "346.98",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 109–144 module",
+      "unit": "buc.",
+      "price": "216.86",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 13–24 module",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 25–36 module",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 37–54 module",
+      "unit": "buc.",
+      "price": "108.43",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 4–12 module",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 55–72 module",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric 73–108 module",
+      "unit": "buc.",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-13"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Tablou electric",
+      "name": "Montaj tablou electric peste 144 module",
+      "unit": "buc.",
+      "price": "260.23",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
