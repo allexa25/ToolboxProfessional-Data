@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "catalog_version": 5,
+  "catalog_version": 6,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "status": "experimental",
   "methodology": {
     "author": "Toolbox Professional",
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 15,
+    "norms_version": 16,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -28,7 +28,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -40,7 +40,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -52,7 +52,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -64,7 +64,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -76,7 +76,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -88,7 +88,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -100,7 +100,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -112,7 +112,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -124,7 +124,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -136,7 +136,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Acoperișuri",
@@ -148,7 +148,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -160,7 +160,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -172,7 +172,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -184,7 +184,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -196,7 +196,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -208,7 +208,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -220,7 +220,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -232,7 +232,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -244,7 +244,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -256,7 +256,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -268,7 +268,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -280,7 +280,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -292,7 +292,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -304,7 +304,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -316,7 +316,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -328,7 +328,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -340,7 +340,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -352,7 +352,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -364,7 +364,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -376,7 +376,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -388,7 +388,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -400,7 +400,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -412,7 +412,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -424,7 +424,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -436,7 +436,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -448,7 +448,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -460,7 +460,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -472,7 +472,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -484,7 +484,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -496,7 +496,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Construcții",
@@ -508,7 +508,55 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare cablu electric",
+      "unit": "m",
+      "price": "4.34",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare corp iluminat",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare priză / întrerupător",
+      "unit": "buc.",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare tablou electric",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -520,7 +568,67 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Identificare și etichetare circuit",
+      "unit": "circuit",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Măsurare rezistență de izolație",
+      "unit": "circuit",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Verificare continuitate conductor",
+      "unit": "circuit",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Verificare protecție diferențială",
+      "unit": "buc.",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj aplică",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -532,7 +640,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -544,7 +652,151 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj corp iluminat exterior",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj iluminat de siguranță",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj lustră / pendul",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj lustră complexă",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj plafonieră",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj profil LED",
+      "unit": "m",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj proiector LED",
+      "unit": "buc.",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj senzor de mișcare",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj spot încastrat",
+      "unit": "buc.",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj sursă alimentare LED",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj doză aparataj",
+      "unit": "buc.",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj doză derivație",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -556,7 +808,103 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză RJ45",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză TV",
+      "unit": "buc.",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză dublă",
+      "unit": "buc.",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză exterior",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză simplă",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză trifazată",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză triplă",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj variator de lumină",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -568,7 +916,67 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător cap-scară",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător cruce",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător dublu",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător simplu",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Realizare conexiuni în doză derivație",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -580,7 +988,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -592,7 +1000,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -604,7 +1012,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -616,7 +1024,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -628,7 +1036,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -640,7 +1048,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -652,7 +1060,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -664,7 +1072,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -676,7 +1084,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -688,7 +1096,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -700,7 +1108,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -712,7 +1120,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -724,7 +1132,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -736,7 +1144,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -748,7 +1156,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -760,7 +1168,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -772,7 +1180,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu date / TV",
+      "unit": "m",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -784,7 +1204,115 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 16–35 mm²",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 2,5–6 mm²",
+      "unit": "m",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 35–70 mm²",
+      "unit": "m",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 6–16 mm²",
+      "unit": "m",
+      "price": "15.61",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 70 mm²",
+      "unit": "m",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu până la 2,5 mm²",
+      "unit": "m",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj canal cablu PVC",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj jgheab metalic cabluri",
+      "unit": "m",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub peste Ø50 mm",
+      "unit": "m",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -796,7 +1324,55 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub până la Ø20 mm",
+      "unit": "m",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub Ø peste 20–32 mm",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub Ø peste 32–50 mm",
+      "unit": "m",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj bară echipotențializare",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -808,7 +1384,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -820,7 +1396,55 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod peste 1,5–2 m",
+      "unit": "buc.",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod peste 2–3 m",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod peste 3 m",
+      "unit": "buc.",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod până la 1,5 m",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -832,7 +1456,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj piesă de separație",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -844,7 +1480,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -856,7 +1492,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Realizare conexiune suplimentară împământare",
+      "unit": "buc.",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -868,7 +1516,43 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare gaură doză BCA",
+      "unit": "buc.",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare gaură doză beton",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare gaură doză cărămidă",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -880,7 +1564,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare străpungere BCA",
+      "unit": "buc.",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -892,7 +1588,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare străpungere cărămidă",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -904,7 +1612,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare șanț BCA",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -916,7 +1636,19 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare șanț cărămidă",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Electrice",
@@ -928,7 +1660,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -940,7 +1672,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -952,7 +1684,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -964,7 +1696,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -976,7 +1708,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -988,7 +1720,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1000,7 +1732,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1012,7 +1744,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1024,7 +1756,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1036,7 +1768,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1048,7 +1780,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1060,7 +1792,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1072,7 +1804,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Finisaje",
@@ -1084,7 +1816,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1096,7 +1828,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1108,7 +1840,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1120,7 +1852,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1132,7 +1864,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1144,7 +1876,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1156,7 +1888,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1168,7 +1900,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1180,7 +1912,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1192,7 +1924,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1204,7 +1936,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1216,7 +1948,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1228,7 +1960,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1240,7 +1972,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1252,7 +1984,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1264,7 +1996,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1276,7 +2008,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1288,7 +2020,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1300,7 +2032,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1312,7 +2044,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1324,7 +2056,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1336,7 +2068,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1348,7 +2080,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1360,7 +2092,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1372,7 +2104,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1384,7 +2116,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1396,7 +2128,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1408,7 +2140,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1420,7 +2152,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1432,7 +2164,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1444,7 +2176,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1456,7 +2188,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1468,7 +2200,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1480,7 +2212,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1492,7 +2224,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1504,7 +2236,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1516,7 +2248,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1528,7 +2260,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1540,7 +2272,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1552,7 +2284,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1564,7 +2296,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1576,7 +2308,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1588,7 +2320,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1600,7 +2332,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1612,7 +2344,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1624,7 +2356,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1636,7 +2368,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1648,7 +2380,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1660,7 +2392,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1672,7 +2404,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1684,7 +2416,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1696,7 +2428,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1708,7 +2440,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1720,7 +2452,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1732,7 +2464,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Instalații",
@@ -1744,7 +2476,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Profile metalice",
@@ -1756,7 +2488,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Profile metalice",
@@ -1768,7 +2500,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Profile metalice",
@@ -1780,7 +2512,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Profile metalice",
@@ -1792,7 +2524,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Scări",
@@ -1804,7 +2536,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Scări",
@@ -1816,7 +2548,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Scări",
@@ -1828,7 +2560,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1840,7 +2572,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1852,7 +2584,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1864,7 +2596,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1876,7 +2608,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1888,7 +2620,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1900,7 +2632,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     },
     {
       "category": "Terasamente",
@@ -1912,7 +2644,7 @@
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
       ],
-      "updated_at": "2026-12-13"
+      "updated_at": "2026-12-14"
     }
   ]
 }
