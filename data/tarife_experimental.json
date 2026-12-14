@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 8,
+  "catalog_version": 9,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 18,
+    "norms_version": 19,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -3816,6 +3816,846 @@
       "name": "Șlefuire suport beton",
       "unit": "m²",
       "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare zidărie din piatră",
+      "unit": "m³",
+      "price": "433.72",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare beton simplu mecanizat",
+      "unit": "m³",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demolare beton armat mecanizat",
+      "unit": "m³",
+      "price": "260.23",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demontare tâmplărie",
+      "unit": "m²",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demontare pardoseală din lemn",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demontare învelitoare acoperiș",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Demontare structură acoperiș",
+      "unit": "m²",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Tăiere beton",
+      "unit": "m",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Sortare moloz",
+      "unit": "m³",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Demolări",
+      "name": "Manipulare manuală moloz",
+      "unit": "m³",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Trasare fundații",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj hidroizolație orizontală",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj hidroizolație verticală",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Aplicare hidroizolație bituminoasă",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj termoizolație XPS fundații",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj membrană cu crampoane",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Fundații",
+      "name": "Montaj distanțieri armături fundații",
+      "unit": "buc.",
+      "price": "2.60",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Turnare beton placă",
+      "unit": "m³",
+      "price": "69.40",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Turnare beton stâlpi",
+      "unit": "m³",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Turnare beton grinzi",
+      "unit": "m³",
+      "price": "104.09",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Turnare beton pereți",
+      "unit": "m³",
+      "price": "95.42",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Nivelare beton",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Elicopterizare beton",
+      "unit": "m²",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Finisare manuală beton",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Tăiere rosturi beton",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Beton",
+      "name": "Tratare beton după turnare",
+      "unit": "m²",
+      "price": "4.34",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Zidărie cărămidă plină",
+      "unit": "m³",
+      "price": "693.96",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Zidărie blocuri ceramice",
+      "unit": "m³",
+      "price": "433.72",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Zidărie blocuri din beton",
+      "unit": "m³",
+      "price": "477.10",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Zidărie din piatră",
+      "unit": "m³",
+      "price": "867.45",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Zidărie aparentă",
+      "unit": "m²",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Montaj buiandrug prefabricat",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Montaj ancore zidărie",
+      "unit": "buc.",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Montaj armare rosturi zidărie",
+      "unit": "m",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Zidărie",
+      "name": "Executare închideri goluri zidărie",
+      "unit": "m²",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Mortar",
+      "name": "Preparare mortar predozat",
+      "unit": "m³",
+      "price": "104.09",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Tencuială manuală pe bază de ciment",
+      "unit": "m²",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Tencuială manuală pe bază de ipsos",
+      "unit": "m²",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Tencuială mecanizată pe bază de ciment",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Tencuială mecanizată pe bază de ipsos",
+      "unit": "m²",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Aplicare șpriț de aderență",
+      "unit": "m²",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Montaj plasă pentru tencuială",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Montaj profile de ghidaj",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Tencuire glafuri",
+      "unit": "m",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Tencuire tavane",
+      "unit": "m²",
+      "price": "73.73",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Tencuială",
+      "name": "Reparații locale tencuială",
+      "unit": "m²",
+      "price": "69.40",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Turnare șapă semiuscată manual",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Turnare șapă semiuscată mecanizat",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Aplicare șapă autonivelantă",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Montaj bandă perimetrală",
+      "unit": "m",
+      "price": "4.34",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Montaj folie sub șapă",
+      "unit": "m²",
+      "price": "5.20",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Montaj termoizolație sub șapă",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Montaj plasă sudată pentru șapă",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Șapă",
+      "name": "Executare rosturi șapă",
+      "unit": "m",
+      "price": "8.67",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj cofraje din lemn",
+      "unit": "m²",
+      "price": "78.07",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj cofraje modulare",
+      "unit": "m²",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj cofraje stâlpi",
+      "unit": "m²",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj cofraje grinzi",
+      "unit": "m²",
+      "price": "95.42",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj cofraje planșee",
+      "unit": "m²",
+      "price": "73.73",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj cofraje pereți",
+      "unit": "m²",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Montaj popi metalici",
+      "unit": "buc.",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Demontare popi metalici",
+      "unit": "buc.",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Aplicare decofrant",
+      "unit": "m²",
+      "price": "3.47",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Cofraje",
+      "name": "Curățare panouri cofraj",
+      "unit": "m²",
+      "price": "8.67",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Debitare oțel-beton",
+      "unit": "kg",
+      "price": "1.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Fasonare etrieri",
+      "unit": "buc.",
+      "price": "5.20",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Asamblare carcase armături",
+      "unit": "kg",
+      "price": "3.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Montaj plasă sudată",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Montaj distanțieri armături",
+      "unit": "buc.",
+      "price": "2.60",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Construcții",
+      "calculator": "Armături",
+      "name": "Montaj conectori mecanici armături",
+      "unit": "buc.",
+      "price": "10.41",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
