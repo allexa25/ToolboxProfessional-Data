@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 10,
+  "catalog_version": 11,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 20,
+    "norms_version": 21,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -5160,6 +5160,330 @@
       "name": "Împrăștiere mecanizată pământ descărcat",
       "unit": "m³",
       "price": "5.20",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Scară din beton",
+      "name": "Montaj cofraj scară",
+      "unit": "m²",
+      "price": "156.14",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Scară din beton",
+      "name": "Decofrare scară",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Scară din beton",
+      "name": "Montaj armături scară",
+      "unit": "kg",
+      "price": "5.64",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Scară din beton",
+      "name": "Turnare beton scară",
+      "unit": "m³",
+      "price": "216.86",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Scară din beton",
+      "name": "Vibrare beton scară",
+      "unit": "m³",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Scară din beton",
+      "name": "Finisare beton trepte",
+      "unit": "buc.",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare trepte cu gresie",
+      "unit": "buc.",
+      "price": "73.73",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare trepte cu granit",
+      "unit": "buc.",
+      "price": "112.77",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare trepte cu marmură",
+      "unit": "buc.",
+      "price": "121.44",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare trepte cu lemn",
+      "unit": "buc.",
+      "price": "104.09",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare trepte cu piatră naturală",
+      "unit": "buc.",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare numai contratreaptă",
+      "unit": "buc.",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Placare numai suprafață de călcare",
+      "unit": "buc.",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Montaj plintă scară",
+      "unit": "m",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Montaj profil antiderapant",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Montaj profil muchie treaptă",
+      "unit": "m",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Chituire placare scară",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Placare trepte",
+      "name": "Nivelare suport trepte",
+      "unit": "buc.",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj balustradă metalică",
+      "unit": "m",
+      "price": "104.09",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj balustradă inox",
+      "unit": "m",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj balustradă aluminiu",
+      "unit": "m",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj balustradă din lemn",
+      "unit": "m",
+      "price": "121.44",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj balustradă din sticlă",
+      "unit": "m",
+      "price": "173.49",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj mână curentă pe perete",
+      "unit": "m",
+      "price": "52.05",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj montant separat",
+      "unit": "buc.",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Montaj panou de sticlă separat",
+      "unit": "buc.",
+      "price": "104.09",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Scări",
+      "calculator": "Balustrade",
+      "name": "Demontare balustradă",
+      "unit": "m",
+      "price": "34.70",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
