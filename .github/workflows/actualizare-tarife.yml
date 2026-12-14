@@ -1,4 +1,4 @@
-name: Actualizare tarife - experimental
+name: Actualizare tarife - public si experimental
 
 on:
   workflow_dispatch:
@@ -40,8 +40,22 @@ jobs:
       - name: Generare catalog experimental
         run: python scripts/generator_catalog.py
 
-      - name: Verificare catalog public nemodificat
-        run: git diff --exit-code -- tarife.json
+      - name: Generare catalog public
+        run: python scripts/generator_public.py
+
+      - name: Publicare catalog public
+        run: |
+          set -e
+          git add tarife.json
+
+          if git diff --cached --quiet; then
+            echo "Catalog public neschimbat."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Actualizare automata catalog public"
+            git push origin HEAD:main
+          fi
 
       - name: Actualizare ramura experimentala
         run: |
@@ -65,7 +79,9 @@ jobs:
       - name: Salvare rezultat experimental
         uses: actions/upload-artifact@v5
         with:
-          name: tarife-experimentale
-          path: data/tarife_experimental.json
+          name: cataloage-tarife
+          path: |
+            tarife.json
+            data/tarife_experimental.json
           retention-days: 7
           if-no-files-found: error
