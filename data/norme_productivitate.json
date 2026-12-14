@@ -1,5 +1,5 @@
 {
-  "version": 15,
+  "version": 16,
   "status": "experimental",
   "indirect_percent": 15,
   "markup_percent": 20,
@@ -457,6 +457,50 @@
     },
     {
       "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare cablu electric",
+      "unit": "m",
+      "hours": 0.05,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Demontare echipament in conditii de siguranta",
+      "excluded": "Materiale, transport deseuri, reparatii, remontare"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare corp iluminat",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Demontare echipament in conditii de siguranta",
+      "excluded": "Materiale, transport deseuri, reparatii, remontare"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare priză / întrerupător",
+      "unit": "buc.",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Demontare echipament in conditii de siguranta",
+      "excluded": "Materiale, transport deseuri, reparatii, remontare"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Demontare tablou electric",
+      "unit": "buc.",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Demontare echipament in conditii de siguranta",
+      "excluded": "Materiale, transport deseuri, reparatii, remontare"
+    },
+    {
+      "category": "Electrice",
       "name": "Executare străpungere",
       "unit": "buc.",
       "hours": 0.5,
@@ -465,6 +509,61 @@
       "included": "Trasare si gaurire uzuala",
       "excluded": "Carotare speciala, etansare",
       "calculator": ""
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Identificare și etichetare circuit",
+      "unit": "circuit",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Operatiune distincta de identificare sau verificare",
+      "excluded": "Remedieri, materiale, deplasare, documentatii si certificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Măsurare rezistență de izolație",
+      "unit": "circuit",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Operatiune distincta de identificare sau verificare",
+      "excluded": "Remedieri, materiale, deplasare, documentatii si certificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Verificare continuitate conductor",
+      "unit": "circuit",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Operatiune distincta de identificare sau verificare",
+      "excluded": "Remedieri, materiale, deplasare, documentatii si certificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "",
+      "name": "Verificare protecție diferențială",
+      "unit": "buc.",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Operatiune distincta de identificare sau verificare",
+      "excluded": "Remedieri, materiale, deplasare, documentatii si certificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj aplică",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
     },
     {
       "category": "Electrice",
@@ -490,6 +589,138 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj corp iluminat exterior",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj iluminat de siguranță",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj lustră / pendul",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj lustră complexă",
+      "unit": "buc.",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj plafonieră",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj profil LED",
+      "unit": "m",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare si fixare profil LED",
+      "excluded": "Materiale, banda LED, alimentator"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj proiector LED",
+      "unit": "buc.",
+      "hours": 0.6,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj senzor de mișcare",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj spot încastrat",
+      "unit": "buc.",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Iluminat",
+      "name": "Montaj sursă alimentare LED",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Asamblare uzuala, fixare si conectare echipament",
+      "excluded": "Materiale, trasee, lucrari la inaltime speciale, alte echipamente"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj doză aparataj",
+      "unit": "buc.",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare doza in locas pregatit",
+      "excluded": "Materiale, gaurire, trasee, conexiuni"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj doză derivație",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si fixare doza in locas pregatit",
+      "excluded": "Materiale, gaurire, trasee, conexiuni"
+    },
+    {
+      "category": "Electrice",
       "name": "Montaj priză",
       "unit": "buc.",
       "hours": 0.25,
@@ -501,6 +732,94 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză RJ45",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză TV",
+      "unit": "buc.",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză dublă",
+      "unit": "buc.",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză exterior",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză simplă",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză trifazată",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj priză triplă",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj variator de lumină",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
       "name": "Montaj întrerupător",
       "unit": "buc.",
       "hours": 0.25,
@@ -509,6 +828,61 @@
       "included": "Fixare mecanism, conectare si verificare",
       "excluded": "Montaj doza, trasee electrice",
       "calculator": "Prize și întrerupătoare"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător cap-scară",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător cruce",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător dublu",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Montaj întrerupător simplu",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare mecanism, rama, conectare si verificare uzuala",
+      "excluded": "Materiale, montaj doza, trasee, verificari speciale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Prize și întrerupătoare",
+      "name": "Realizare conexiuni în doză derivație",
+      "unit": "buc.",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Realizare conexiuni uzuale in doza",
+      "excluded": "Materiale, montaj doza, trasee"
     },
     {
       "category": "Electrice",
@@ -699,6 +1073,17 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu date / TV",
+      "unit": "m",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
       "name": "Montaj cablu electric",
       "unit": "m",
       "hours": 0.08,
@@ -710,6 +1095,105 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 16–35 mm²",
+      "unit": "m",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 2,5–6 mm²",
+      "unit": "m",
+      "hours": 0.12,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 35–70 mm²",
+      "unit": "m",
+      "hours": 0.4,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 6–16 mm²",
+      "unit": "m",
+      "hours": 0.18,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu peste 70 mm²",
+      "unit": "m",
+      "hours": 0.6,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj cablu până la 2,5 mm²",
+      "unit": "m",
+      "hours": 0.08,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare si tragere cablu",
+      "excluded": "Materiale, tuburi, santuri, terminatii, aparataj"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj canal cablu PVC",
+      "unit": "m",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare, fixare si accesorii uzuale",
+      "excluded": "Materiale, santuri, tragere cabluri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj jgheab metalic cabluri",
+      "unit": "m",
+      "hours": 0.45,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare, fixare si accesorii uzuale",
+      "excluded": "Materiale, santuri, tragere cabluri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub peste Ø50 mm",
+      "unit": "m",
+      "hours": 0.3,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare, fixare si accesorii uzuale",
+      "excluded": "Materiale, santuri, tragere cabluri"
+    },
+    {
+      "category": "Electrice",
       "name": "Montaj tub protecție",
       "unit": "m",
       "hours": 0.12,
@@ -718,6 +1202,50 @@
       "included": "Debitare, pozitionare si fixare tub",
       "excluded": "Executare santuri, tragere cabluri",
       "calculator": "Trasee electrice"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub până la Ø20 mm",
+      "unit": "m",
+      "hours": 0.12,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare, fixare si accesorii uzuale",
+      "excluded": "Materiale, santuri, tragere cabluri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub Ø peste 20–32 mm",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare, fixare si accesorii uzuale",
+      "excluded": "Materiale, santuri, tragere cabluri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Trasee electrice",
+      "name": "Montaj tub Ø peste 32–50 mm",
+      "unit": "m",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Debitare, pozitionare, fixare si accesorii uzuale",
+      "excluded": "Materiale, santuri, tragere cabluri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj bară echipotențializare",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare si conectare element distinct",
+      "excluded": "Materiale, conexiuni deja incluse in alte operatiuni, masuratori"
     },
     {
       "category": "Electrice",
@@ -743,6 +1271,50 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod peste 1,5–2 m",
+      "unit": "buc.",
+      "hours": 1.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, introducere si conectare electrod",
+      "excluded": "Materiale, sapaturi, teren dificil, masuratori"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod peste 2–3 m",
+      "unit": "buc.",
+      "hours": 1.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, introducere si conectare electrod",
+      "excluded": "Materiale, sapaturi, teren dificil, masuratori"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod peste 3 m",
+      "unit": "buc.",
+      "hours": 2.0,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, introducere si conectare electrod",
+      "excluded": "Materiale, sapaturi, teren dificil, masuratori"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj electrod până la 1,5 m",
+      "unit": "buc.",
+      "hours": 0.75,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Pozitionare, introducere si conectare electrod",
+      "excluded": "Materiale, sapaturi, teren dificil, masuratori"
+    },
+    {
+      "category": "Electrice",
       "name": "Montaj electrod împământare",
       "unit": "buc.",
       "hours": 0.75,
@@ -751,6 +1323,17 @@
       "included": "Pozitionare, introducere si conectare electrod",
       "excluded": "Sapaturi, masuratori",
       "calculator": "Împământare"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Montaj piesă de separație",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare si conectare element distinct",
+      "excluded": "Materiale, conexiuni deja incluse in alte operatiuni, masuratori"
     },
     {
       "category": "Electrice",
@@ -776,6 +1359,17 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Împământare",
+      "name": "Realizare conexiune suplimentară împământare",
+      "unit": "buc.",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Fixare si conectare element distinct",
+      "excluded": "Materiale, conexiuni deja incluse in alte operatiuni, masuratori"
+    },
+    {
+      "category": "Electrice",
       "name": "Astupare șanțuri",
       "unit": "m",
       "hours": 0.15,
@@ -784,6 +1378,39 @@
       "included": "Umplere si nivelare santuri",
       "excluded": "Glet, slefuire, zugravire",
       "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare gaură doză BCA",
+      "unit": "buc.",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare gaură doză beton",
+      "unit": "buc.",
+      "hours": 0.5,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare gaură doză cărămidă",
+      "unit": "buc.",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
     },
     {
       "category": "Electrice",
@@ -798,6 +1425,17 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare străpungere BCA",
+      "unit": "buc.",
+      "hours": 0.2,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
+    },
+    {
+      "category": "Electrice",
       "name": "Executare străpungere beton",
       "unit": "buc.",
       "hours": 0.8,
@@ -806,6 +1444,17 @@
       "included": "Trasare si gaurire beton",
       "excluded": "Carotare speciala, etansare",
       "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare străpungere cărămidă",
+      "unit": "buc.",
+      "hours": 0.35,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
     },
     {
       "category": "Electrice",
@@ -820,6 +1469,17 @@
     },
     {
       "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare șanț BCA",
+      "unit": "m",
+      "hours": 0.15,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
+    },
+    {
+      "category": "Electrice",
       "name": "Executare șanț beton",
       "unit": "m",
       "hours": 0.5,
@@ -828,6 +1488,17 @@
       "included": "Trasare, taiere si degajare sant",
       "excluded": "Astupare, montaj tuburi",
       "calculator": "Șanțuri și străpungeri"
+    },
+    {
+      "category": "Electrice",
+      "calculator": "Șanțuri și străpungeri",
+      "name": "Executare șanț cărămidă",
+      "unit": "m",
+      "hours": 0.25,
+      "status": "experimental",
+      "method": "own_assumption",
+      "included": "Trasare, taiere sau gaurire si curatare uzuala",
+      "excluded": "Materiale, astupare, carotare speciala, interventii structurale"
     },
     {
       "category": "Electrice",
