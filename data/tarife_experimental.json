@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 9,
+  "catalog_version": 10,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 19,
+    "norms_version": 20,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -4656,6 +4656,510 @@
       "name": "Montaj conectori mecanici armături",
       "unit": "buc.",
       "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Decopertare strat vegetal manual",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Decopertare strat vegetal mecanizat",
+      "unit": "m²",
+      "price": "2.17",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Săpătură manuală în teren tare",
+      "unit": "m³",
+      "price": "433.72",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Săpătură mecanizată în teren tare",
+      "unit": "m³",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Săpătură manuală lângă utilități",
+      "unit": "m³",
+      "price": "477.10",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Finisare fund săpătură",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Încărcare manuală pământ",
+      "unit": "m³",
+      "price": "69.40",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Încărcare mecanizată pământ",
+      "unit": "m³",
+      "price": "5.20",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Nivelare teren manuală",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Săpături",
+      "name": "Nivelare teren mecanizată",
+      "unit": "m²",
+      "price": "2.17",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură pământ mecanizată",
+      "unit": "m³",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură balast manuală",
+      "unit": "m³",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură balast mecanizată",
+      "unit": "m³",
+      "price": "7.81",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură piatră spartă manuală",
+      "unit": "m³",
+      "price": "69.40",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură piatră spartă mecanizată",
+      "unit": "m³",
+      "price": "8.67",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură nisip manuală",
+      "unit": "m³",
+      "price": "47.71",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Umplutură nisip mecanizată",
+      "unit": "m³",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Umpluturi",
+      "name": "Așternere geotextil",
+      "unit": "m²",
+      "price": "8.67",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Săpătură manuală șanț",
+      "unit": "m³",
+      "price": "346.98",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Săpătură mecanizată șanț",
+      "unit": "m³",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Finisare fund șanț",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Executare pat de nisip",
+      "unit": "m³",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Umplere manuală șanț",
+      "unit": "m³",
+      "price": "60.72",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Umplere mecanizată șanț",
+      "unit": "m³",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Montaj sprijiniri șanț",
+      "unit": "m²",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Demontare sprijiniri șanț",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Șanțuri",
+      "name": "Supraveghere epuismente",
+      "unit": "h",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Taluzuri",
+      "name": "Profilare mecanizată taluz",
+      "unit": "m²",
+      "price": "5.20",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Taluzuri",
+      "name": "Așternere pământ vegetal pe taluz",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Taluzuri",
+      "name": "Însămânțare taluz",
+      "unit": "m²",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Taluzuri",
+      "name": "Montaj geotextil pe taluz",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Taluzuri",
+      "name": "Montaj geomată antierozivă",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Taluzuri",
+      "name": "Pereere taluz cu piatră",
+      "unit": "m²",
+      "price": "130.12",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Compactare",
+      "name": "Compactare manuală",
+      "unit": "m²",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Compactare",
+      "name": "Compactare cu mai compactor",
+      "unit": "m²",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Compactare",
+      "name": "Compactare cu placă vibrantă",
+      "unit": "m²",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Compactare",
+      "name": "Compactare cu cilindru compactor",
+      "unit": "m²",
+      "price": "2.17",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Compactare",
+      "name": "Compactare în șanțuri",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Compactare",
+      "name": "Udare strat înainte de compactare",
+      "unit": "m²",
+      "price": "3.47",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Transport pământ",
+      "name": "Transport pământ – tarif orar șofer",
+      "unit": "h",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Transport pământ",
+      "name": "Staționare la încărcare/descărcare",
+      "unit": "h",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Terasamente",
+      "calculator": "Transport pământ",
+      "name": "Împrăștiere mecanizată pământ descărcat",
+      "unit": "m³",
+      "price": "5.20",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
