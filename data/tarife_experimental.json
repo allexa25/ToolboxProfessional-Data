@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "catalog_version": 7,
+  "catalog_version": 8,
   "country": "RO",
   "currency": "RON",
   "vat_included": false,
@@ -14,7 +14,7 @@
     "indirect_percent": "15",
     "markup_percent": "20",
     "productivity_status": "unvalidated",
-    "norms_version": 17,
+    "norms_version": 18,
     "description": "Cost orar estimat din date Eurostat. Orele pe unitate sunt ipoteze proprii, nevalidate."
   },
   "rates": [
@@ -1763,7 +1763,7 @@
       "calculator": "Parchet",
       "name": "Montaj parchet laminat",
       "unit": "m²",
-      "price": "34.70",
+      "price": "29.49",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
@@ -3120,6 +3120,702 @@
       "name": "Înlocuire individuală țiglă",
       "unit": "buc.",
       "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj gresie format mare",
+      "unit": "m²",
+      "price": "121.44",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj faianță format mare",
+      "unit": "m²",
+      "price": "138.79",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj mozaic",
+      "unit": "m²",
+      "price": "156.14",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj gresie diagonal",
+      "unit": "m²",
+      "price": "112.77",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj gresie tip parchet",
+      "unit": "m²",
+      "price": "108.43",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Debitare plăci la 45°",
+      "unit": "m",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Găurire plăci ceramice",
+      "unit": "buc.",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj profil de finisare",
+      "unit": "m",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gresie și faianță",
+      "name": "Montaj distanțiere de nivelare",
+      "unit": "m²",
+      "price": "8.67",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj parchet stratificat flotant",
+      "unit": "m²",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj parchet stratificat lipit",
+      "unit": "m²",
+      "price": "60.72",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj parchet masiv",
+      "unit": "m²",
+      "price": "78.07",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj parchet SPC",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj parchet în spic",
+      "unit": "m²",
+      "price": "69.40",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj folie suport",
+      "unit": "m²",
+      "price": "5.20",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Montaj profil de trecere",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Rașchetare parchet",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Parchet",
+      "name": "Lăcuire parchet",
+      "unit": "m²",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Zugrăveli",
+      "name": "Aplicare vopsea lavabilă pe tavan",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Zugrăveli",
+      "name": "Aplicare vopsea decorativă",
+      "unit": "m²",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Zugrăveli",
+      "name": "Aplicare vopsea texturată",
+      "unit": "m²",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Zugrăveli",
+      "name": "Aplicare vopsea lavabilă exterior",
+      "unit": "m²",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Zugrăveli",
+      "name": "Protejare suprafețe înainte de zugrăvire",
+      "unit": "m²",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Glet",
+      "name": "Aplicare glet de încărcare",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Glet",
+      "name": "Aplicare glet de finisaj",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Glet",
+      "name": "Aplicare plasă de armare",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Glet",
+      "name": "Montaj colțare de protecție",
+      "unit": "m",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Montaj strat suplimentar de gips-carton",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Montaj gips-carton prin lipire",
+      "unit": "m²",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Montaj tavan casetat",
+      "unit": "m²",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Execuție scafă gips-carton",
+      "unit": "m",
+      "price": "86.74",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Chituire îmbinări gips-carton",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Montaj vată minerală",
+      "unit": "m²",
+      "price": "13.01",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Montaj trapă de vizitare",
+      "unit": "buc.",
+      "price": "65.06",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Execuție gol pentru spot",
+      "unit": "buc.",
+      "price": "8.67",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Gips-carton",
+      "name": "Execuție glaf din gips-carton",
+      "unit": "m",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Plinte",
+      "name": "Montaj plinte PVC",
+      "unit": "m",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Plinte",
+      "name": "Montaj plinte MDF",
+      "unit": "m",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Plinte",
+      "name": "Montaj plinte din lemn",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Plinte",
+      "name": "Montaj plinte ceramice",
+      "unit": "m",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Plinte",
+      "name": "Montaj plinte din aluminiu",
+      "unit": "m",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Chit de rosturi",
+      "name": "Chituire rosturi cu chit epoxidic",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Chit de rosturi",
+      "name": "Aplicare silicon sanitar",
+      "unit": "m",
+      "price": "10.41",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Chit de rosturi",
+      "name": "Îndepărtare chit vechi",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Tapet",
+      "name": "Montaj tapet vinilic",
+      "unit": "m²",
+      "price": "39.04",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Tapet",
+      "name": "Montaj tapet vlies",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Tapet",
+      "name": "Montaj fototapet",
+      "unit": "m²",
+      "price": "56.38",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "Tapet",
+      "name": "Montaj tapet textil",
+      "unit": "m²",
+      "price": "60.72",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Demontare gresie",
+      "unit": "m²",
+      "price": "34.70",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Demontare faianță",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Demontare parchet",
+      "unit": "m²",
+      "price": "17.35",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Demontare plinte",
+      "unit": "m",
+      "price": "6.94",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Demontare gips-carton",
+      "unit": "m²",
+      "price": "26.02",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Îndepărtare tapet",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Îndepărtare vopsea veche",
+      "unit": "m²",
+      "price": "21.69",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Îndepărtare glet vechi",
+      "unit": "m²",
+      "price": "30.36",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Reparații locale ale suprafețelor",
+      "unit": "m²",
+      "price": "43.37",
+      "sources": [
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
+        "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
+      ],
+      "updated_at": "2026-12-14"
+    },
+    {
+      "category": "Finisaje",
+      "calculator": "",
+      "name": "Șlefuire suport beton",
+      "unit": "m²",
+      "price": "26.02",
       "sources": [
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_lev/default/table",
         "https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table"
